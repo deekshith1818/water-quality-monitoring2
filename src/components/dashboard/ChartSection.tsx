@@ -82,26 +82,26 @@ const ChartSection = () => {
                 <stop offset="95%" stopColor={config.color} stopOpacity={0} />
               </linearGradient>
             </defs>
-            <CartesianGrid strokeDasharray="3 3" stroke="hsl(215 15% 18%)" />
+            <CartesianGrid strokeDasharray="3 3" stroke="hsl(210 30% 86%)" />
             <XAxis
               dataKey="time"
-              stroke="hsl(215 12% 55%)"
+              stroke="hsl(210 15% 46%)"
               tick={{ fontSize: 11 }}
               tickLine={false}
               axisLine={false}
             />
             <YAxis
-              stroke="hsl(215 12% 55%)"
+              stroke="hsl(210 15% 46%)"
               tick={{ fontSize: 11 }}
               tickLine={false}
               axisLine={false}
             />
             <Tooltip
               contentStyle={{
-                backgroundColor: "hsl(215 25% 10%)",
-                border: "1px solid hsl(215 15% 18%)",
+                backgroundColor: "hsl(210 60% 98%)",
+                border: "1px solid hsl(210 30% 86%)",
                 borderRadius: "12px",
-                color: "hsl(200 20% 92%)",
+                color: "hsl(210 40% 14%)",
                 fontSize: 12,
               }}
             />
