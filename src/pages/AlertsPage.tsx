@@ -11,7 +11,7 @@ const severityConfig = {
 };
 
 const severities = ["all", "low", "medium", "high", "critical"] as const;
-const parameters = ["all", "Temperature", "pH Level", "Turbidity", "Water Level"] as const;
+const parameters = ["all", "Temperature", "pH Level", "Turbidity", "TDS"] as const;
 
 const AlertsPage = () => {
   const [severityFilter, setSeverityFilter] = useState<string>("all");
@@ -43,9 +43,8 @@ const AlertsPage = () => {
               key={sev}
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
-              className={`glass-panel rounded-2xl p-4 text-center cursor-pointer transition-all hover:shadow-lg ${
-                severityFilter === sev ? "ring-2 ring-primary" : ""
-              }`}
+              className={`glass-panel rounded-2xl p-4 text-center cursor-pointer transition-all hover:shadow-lg ${severityFilter === sev ? "ring-2 ring-primary" : ""
+                }`}
               onClick={() => setSeverityFilter(severityFilter === sev ? "all" : sev)}
             >
               <p className={`text-3xl font-bold font-mono ${config.text}`}>{count}</p>
@@ -63,11 +62,10 @@ const AlertsPage = () => {
             <button
               key={p}
               onClick={() => setParamFilter(p)}
-              className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
-                paramFilter === p
+              className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${paramFilter === p
                   ? "bg-primary text-primary-foreground"
                   : "bg-secondary text-secondary-foreground hover:bg-secondary/80"
-              }`}
+                }`}
             >
               {p === "all" ? "All Params" : p}
             </button>
@@ -91,9 +89,8 @@ const AlertsPage = () => {
               initial={{ opacity: 0, x: -10 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: idx * 0.05 }}
-              className={`glass-panel rounded-2xl p-4 flex items-start gap-4 ${
-                alert.severity === "critical" ? "animate-alert-flash" : ""
-              }`}
+              className={`glass-panel rounded-2xl p-4 flex items-start gap-4 ${alert.severity === "critical" ? "animate-alert-flash" : ""
+                }`}
             >
               <div className={`p-2 rounded-xl ${config.bg}`}>
                 <Icon className={`w-5 h-5 ${config.text}`} />

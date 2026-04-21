@@ -9,13 +9,11 @@ import {
   Settings,
   ChevronLeft,
   Droplets,
-  Cylinder,
 } from "lucide-react";
 
 const navItems = [
   { icon: LayoutDashboard, label: "Dashboard", path: "/dashboard" },
   { icon: Activity, label: "Live Monitor", path: "/live-monitor" },
-  { icon: Cylinder, label: "Tank Status", path: "/tank-status" },
   { icon: Bell, label: "Alerts", path: "/alerts" },
   { icon: BarChart3, label: "Analytics", path: "/analytics" },
   { icon: Settings, label: "Settings", path: "/settings" },
@@ -67,11 +65,10 @@ const AppSidebar = ({ collapsed, onToggle }: AppSidebarProps) => {
               key={item.label}
               onClick={() => navigate(item.path)}
               whileHover={{ x: 2 }}
-              className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl transition-all relative group ${
-                isActive
+              className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl transition-all relative group ${isActive
                   ? "bg-sidebar-primary/15 text-sidebar-primary"
                   : "text-sidebar-foreground hover:bg-sidebar-accent"
-              }`}
+                }`}
             >
               {isActive && (
                 <motion.div

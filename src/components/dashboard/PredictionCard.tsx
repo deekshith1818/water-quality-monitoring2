@@ -56,6 +56,7 @@ const PredictionCard = () => {
             { label: "Temperature", prediction: "Stable", trend: "→" },
             { label: "pH Level", prediction: "Slight drop", trend: "↓" },
             { label: "Turbidity", prediction: "Improving", trend: "↓" },
+            { label: "TDS", prediction: "Stable", trend: "→" },
           ].map((item) => (
             <div key={item.label} className="flex items-center justify-between text-xs">
               <span className="text-muted-foreground">{item.label}</span>
